@@ -1,0 +1,6 @@
+Dataset Name: Superstore Sales Dataset
+
+Dataset Source: Kaggle
+
+Dataset Link:
+https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
